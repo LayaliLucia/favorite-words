@@ -17,7 +17,7 @@ The goal of this project was to:
 - Create something personal and fun
 
 ## 📌 Notes
-This is a beginner-friendly project — not a full production app.  
+This is a beginner-friendly project not a full production app.  
 It was created with ❤️ as part of my Flutter learning journey.
 
 ---
